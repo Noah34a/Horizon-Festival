@@ -1,0 +1,98 @@
+main {
+  max-width: 500px;
+  margin: auto;
+}
+
+nav {
+  display: flex;
+  gap: 10px;
+}
+
+header {
+  background-image: url("../image/festivall.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 20px;
+  color: white;
+  text-shadow: 1px 1px 4px black;
+}
+
+header h1 {
+  font-size: 40px;
+  margin: 10px 0;
+}
+
+button {
+  padding: 10px 15px;
+  background: white;
+  border: 1px solid #ccc;
+}
+
+article {
+  background: white;
+  padding: 15px;
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+}
+
+article h3 {
+  margin-top: 0;
+}
+
+article button {
+  margin-top: 10px;
+}
+
+.jours {
+  display: flex;
+  gap: 10px;
+  padding: 15px;
+}
+
+.jours button {
+  width: 50%;
+  padding: 15px;
+  background-color: white;
+  border: 1px solid black;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.jours .actif {
+  background-color: #202020;
+  color: white;
+}
+
+h2 {
+  margin: 20px 15px;
+}
+
+.concert {
+  margin: 10px 15px;
+  padding: 15px;
+}
+
+.infos {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.artiste {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.artiste h3 {
+  margin: 0 0 5px;
+  font-size: 20px;
+}
+
+.artiste button {
+  min-height: 44px;
+  padding: 10px 15px;
+}
